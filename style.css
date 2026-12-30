@@ -516,13 +516,20 @@ h1, h2, h3, .display-title {
     border-bottom: 1px solid var(--light-border);
 }
 
-.port-img-wrap img {
+.port-img-wrap img,
+.port-img-wrap video {
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: top center;
     cursor: zoom-in;
     transition: transform 0.35s ease;
+    display: block;
+}
+
+.port-img-wrap video {
+    cursor: pointer;
+    object-position: center;
 }
 
 .port-card:hover .port-img-wrap img {
